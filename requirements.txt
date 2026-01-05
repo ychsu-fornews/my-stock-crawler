@@ -1,0 +1,7 @@
+flask
+aiohttp
+beautifulsoup4
+pandas
+nest_asyncio
+gunicorn
+lxml
